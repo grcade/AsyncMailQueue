@@ -1,0 +1,17 @@
+{
+    "name": "asyncmailqueue",
+    "version": "1.0.0",
+    "description": "Build a system where creating a task triggers an email job via queue, with retries, failure handling, and scaling.",
+    "license": "ISC",
+    "author": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "bullmq": "^5.74.0",
+        "express": "^5.2.1"
+    }
+}
